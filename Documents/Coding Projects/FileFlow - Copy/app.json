@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "FileFlow",
+    "slug": "FileFlow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B00"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fileflow.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6B00"
+      },
+      "softwareKeyboardLayoutMode": "pan",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.fileflow.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "FileFlow",
+      "shortName": "FileFlow",
+      "themeColor": "#FF6B00",
+      "backgroundColor": "#121212"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow FileFlow to scan QR invites"
+        }
+      ],
+      "expo-web-browser",
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ],
+    "scheme": "fileflow"
+  }
+}

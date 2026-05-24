@@ -1,0 +1,16 @@
+export type InAppNotificationType =
+  | 'general'
+  | 'checklist_submitted'
+  | 'checklist_revision_requested'
+  | 'checklist_bac_pending'
+  | 'checklist_dept_head_approved'
+  | 'checklist_bac_approved'
+  | 'checklist_archived'
+  | 'item_shared'
+  | 'share_link_created'
+  | 'share_link_revoked'
+  | 'share_link_accessed'
+  | 'storage_cleanup'
+  | 'qr_invite_created'
+  | 'qr_invite_applied'
+  | 'qr_invite_redeemed';

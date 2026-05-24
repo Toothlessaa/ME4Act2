@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FileFlow.Api",
+    "\\FileFlow.Api\\Data",
+    "\\FileFlow.Api\\DTOs",
+    "\\FileFlow.Api\\Infrastructure",
+    "\\FileFlow.Api\\Migrations",
+    "\\FileFlow.Api\\Models",
+    "\\FileFlow.Api\\Properties",
+    "\\FileFlow.Api\\storage",
+    "\\FileFlow.Api\\storage\\uploads"
+  ],
+  "SelectedNode": "\\FileFlow.Api\\appsettings.json",
+  "PreviewInSolutionExplorer": false
+}
